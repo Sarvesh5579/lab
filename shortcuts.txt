@@ -1,0 +1,9 @@
+history -c
+history -d -5--1
+
+set +o history (to pause history)
+
+printf "\e[5A\e[J" (to delete last 5 lines from cmd)
+
+
+mpi chl nhi rha check krna
